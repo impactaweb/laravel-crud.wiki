@@ -1,0 +1,55 @@
+# Campo índice da listagem:
+Ao instanciar a listagem, informe o nome do campo que será o índice, como no exemplo abaixo:
+```php
+$listagem = new Listing('id_usuario');
+```
+# Fonte de dados:
+É de onde a listagem irá buscar os registros no banco de dados.
+Pode ser uma tabela ou a instância de uma model, exemplos:
+
+```php
+$listagem->setSource(DB::table('tb_usuarios'));
+// ou via Model:
+$listagem->setSource(User::class);
+```
+Dica: Nessa etapa é possível iniciar a query com alguma condição fixa, exemplo:
+```php
+$listagem->setSource(User::class)->where('ativo', 1));
+```
+Dessa forma a busca da listagem sempre iniciará a partir daí.
+
+# Informando as colunas:
+O método recebe um array que pode ser de várias formas:
+### Simples, apenas informando os nomes dos campos:
+```php
+$listagem->setColumns(['nome', 'email', 'data_nascimento']);
+// Irá imprimir as colunas apenas transformando o nome dos campos com a primeira letra em maiúsculo de cada palavra:
+Nome - Email - Data Nascimento
+```
+### Com mais detalhes, informando o label:
+```php
+$listagem->setColumns([
+    'nome' => 'Nome do Candidato',
+    'email' => 'E-mail',
+    'data_nascimento' => 'Data de nascimento',
+]);
+```
+### Avançado, com possibilidade de callbacks. No exemplo abaixo iremos imprimir o que estiver no campo "nome" em maiúsculo e o que estiver no campo "data_nascimento" com uma formatação diferente:
+```php 
+$listagem->setColumns([
+    'nome' => [
+        'label' => 'Nome do Candidato',
+        'callback' => function($nome) {
+           return strtoupper($nome);
+        }
+     ],
+    'email' => 'E-mail',
+    'data_nascimento' => [
+        'label' => 'Data de nascimento',
+        'callback' => function($data) {
+             return \Carbon\Carbon::parse($data)->format('d/m/Y');
+        }
+     ],
+]);
+```
+
