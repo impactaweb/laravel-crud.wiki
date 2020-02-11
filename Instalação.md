@@ -53,4 +53,6 @@ Este link irá abrir o repositório da lib, clique em <strong>gerar token</stron
 ```
 
 ### Pronto já pode começar a usar a lib
+
+Obs: caso lib não seja instalada, tente roda um composer update e verifique se foi instalada
  
