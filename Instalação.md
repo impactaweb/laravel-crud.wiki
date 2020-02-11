@@ -51,6 +51,16 @@ Este link irá abrir o repositório da lib, clique em <strong>gerar token</stron
  Impactaweb\Crud\CrudServiceProvider::class
 ...
 ```
+8. Rode o comando para referir os arquivos staticos da lib:
+```shell
+php artisan vendor:publish --tag=public --force
+```
+9. Agora referencie o javascript e css da lib no seu blade:
+```blade
+<link rel="stylesheet" media="screen" href="{{ asset('/vendor/impactaweb/crud/form/form.css') }}" />
+...
+<script rel="text/javascript" src="{{ asset('/vendor/impactaweb/crud/form/form.js') }}"></script>
+```
 
 ### Pronto já pode começar a usar a lib
 
