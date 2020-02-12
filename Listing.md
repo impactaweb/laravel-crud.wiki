@@ -52,4 +52,9 @@ $listagem->setColumns([
      ],
 ]);
 ```
+### Por fim, para renderizar a listagem:
+```php
+$listagem->render();
+```
+
 
