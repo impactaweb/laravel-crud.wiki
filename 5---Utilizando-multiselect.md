@@ -1,0 +1,1 @@
+A blibioteca para o uso do multiselect é um aversão atualizada da lib [bootstrap-multilselect](https://github.com/davidstutz/bootstrap-multiselect) , para saber os comando de ativação e configurações, consulte a [documenteção oficial](http://davidstutz.de/bootstrap-multiselect/)
