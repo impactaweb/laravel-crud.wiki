@@ -57,7 +57,9 @@ $listagem->setColumns([
 
 # Ações da listagem:
 Por padrão a listagem já vem com as 3 ações básicas configuradas: editar, inserir, excluir.
-Caso queira, pode personalizar:
+::warning:: No arquivo de configurações da lib você pode informar as urls padrão para cada ação.
+
+Caso queira, pode personalizar sob demanda:
 ```php
 $listagem->setActions([
    'editar' => [
@@ -71,6 +73,7 @@ Ou se não quiser nenhuma ação na listagem, informe FALSE no segundo parâmetr
 $listagem = new Listing('id_usuario', false);
 ```
 Estas ações são personalizáveis e muito dependentes do front, a classe em si não faz muito até o momento.
+Digamos que está na versão beta e aceitando sugestões.
 
 # Por fim, para renderizar a listagem:
 ```php
