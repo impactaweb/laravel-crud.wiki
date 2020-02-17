@@ -55,7 +55,7 @@ $listagem->setColumns([
 ```
 OBS: se o campo data estiver declarado como protected $dates na Model, irá dar problema, pois o tipo do campo vem diferente. O ideal seria um acessor() nestes casos. Callbacks seriam apenas um quebra galho em situações específicas.
 
-### Ações da listagem:
+# Ações da listagem:
 Por padrão a listagem já vem com as 3 ações básicas configuradas: editar, inserir, excluir.
 Caso queira, pode personalizar:
 ```php
@@ -72,11 +72,11 @@ $listagem = new Listing('id_usuario', false);
 ```
 Estas ações são personalizáveis e muito dependentes do front, a classe em si não faz muito até o momento.
 
-### Por fim, para renderizar a listagem:
+# Por fim, para renderizar a listagem:
 ```php
 $listagem->render();
 ```
-## Problemas comuns:
+# Problemas comuns:
 ### campos de data em callback
 Se por exemplo você tentar formatar um campo de data(ex: created_at) e este estiver declarado como `protected $dates` na Model, irá dar problema. Neste caso é melhor utilizar um acessor() ao invés de formatar direto na listagem, até recomendado.
 
