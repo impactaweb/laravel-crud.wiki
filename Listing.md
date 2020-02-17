@@ -51,6 +51,7 @@ $listagem->setColumns([
         }
      ],
 ]);
+```
 
 ### Ações da listagem:
 Por padrão a listagem já vem com as 3 ações básicas configuradas: editar, inserir, excluir.
