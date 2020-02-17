@@ -78,7 +78,7 @@ $listagem->render();
 ```
 Este método aceita como parâmetro uma view diferente, caso necessário fugir do default.
 
-# Problemas comuns :exclamation:
+# Problemas comuns
 ### campos de data em callback
 Se por exemplo você tentar formatar um campo de data(ex: created_at) e este estiver declarado como `protected $dates` na Model, irá dar problema. Neste caso é melhor utilizar um acessor() ao invés de formatar direto na listagem, até recomendado.
 
