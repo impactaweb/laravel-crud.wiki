@@ -23,7 +23,8 @@ O método recebe um array que pode ser de várias formas:
 ### Simples, apenas informando os nomes dos campos:
 ```php
 $listagem->setColumns(['nome', 'email', 'data_nascimento']);
-// Irá imprimir as colunas apenas transformando o nome dos campos com a primeira letra em maiúsculo de cada palavra:
+// Irá imprimir as colunas apenas transformando o nome dos campos 
+// com a primeira letra em maiúsculo de cada palavra:
 Nome - Email - Data Nascimento
 ```
 ### Com mais detalhes, informando o label:
