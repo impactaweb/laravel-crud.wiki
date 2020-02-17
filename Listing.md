@@ -64,11 +64,11 @@ $listagem->setActions([
 ])
 ```
 Ou se não quiser nenhuma ação na listagem, informe FALSE no segundo parâmetro ao instanciar a classe:
+```php
 $listagem = new Listing('id_usuario', false);
-
+```
 Estas ações são personalizáveis e muito dependentes do front, a classe em si não faz muito até o momento.
 
-```
 ### Por fim, para renderizar a listagem:
 ```php
 $listagem->render();
