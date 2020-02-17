@@ -51,6 +51,23 @@ $listagem->setColumns([
         }
      ],
 ]);
+
+### Ações da listagem:
+Por padrão a listagem já vem com as 3 ações básicas configuradas: editar, inserir, excluir.
+Caso queira, pode personalizar:
+```php
+$listagem->setActions([
+   'editar' => [
+       'url' => 'edit',
+       'method' => 'post', // neste exemplo foge do Resource do laravel
+    ]
+])
+```
+Ou se não quiser nenhuma ação na listagem, informe FALSE no segundo parâmetro ao instanciar a classe:
+$listagem = new Listing('id_usuario', false);
+
+Estas ações são personalizáveis e muito dependentes do front, a classe em si não faz muito até o momento.
+
 ```
 ### Por fim, para renderizar a listagem:
 ```php
