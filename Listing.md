@@ -90,7 +90,7 @@ Digamos que está na versão beta e aceitando sugestões.
 ```php
 $listagem->render();
 ```
-Este método aceita como parâmetro uma view diferente, caso necessário fugir do default.
+Este método aceita como parâmetro uma view diferente, caso seja necessário fugir do default.
 
 # Problemas comuns
 ### campos de data em callback
