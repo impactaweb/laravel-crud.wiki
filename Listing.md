@@ -86,6 +86,8 @@ $listagem->setActions(
 Estas ações são personalizáveis e muito dependentes do front, a classe em si não faz muito até o momento.
 Digamos que está na versão beta e aceitando sugestões.
 
+:exclamation: É necessário ter as rotas definidas e o controller ter os métodos correspondentes, não há nada abstrato até então.
+
 # Por fim, para renderizar a listagem:
 ```php
 $listagem->render();
