@@ -20,14 +20,14 @@ Dessa forma a busca da listagem sempre iniciará a partir daí.
 
 # Informando as colunas:
 O método recebe um array que pode ser de várias formas:
-### Simples, apenas informando os nomes dos campos:
+### Simples: apenas informando os nomes dos campos:
 ```php
 $listagem->setColumns(['nome', 'email', 'data_nascimento']);
 // Irá imprimir as colunas apenas transformando o nome dos campos 
 // com a primeira letra em maiúsculo de cada palavra:
 Nome - Email - Data Nascimento
 ```
-### Com mais detalhes, informando o label:
+### Com mais detalhes: informando o label:
 ```php
 $listagem->setColumns([
     'nome' => 'Nome do Candidato',
@@ -35,7 +35,7 @@ $listagem->setColumns([
     'data_nascimento' => 'Data de nascimento',
 ]);
 ```
-### Avançado, com possibilidade de callbacks. No exemplo abaixo iremos imprimir o que estiver no campo "nome" em maiúsculo e o que estiver no campo "data_nascimento" com uma formatação diferente:
+### Avançado: com possibilidade de callbacks. No exemplo abaixo iremos imprimir o que estiver no campo "nome" em maiúsculo e o que estiver no campo "data_nascimento" com uma formatação diferente:
 ```php 
 $listagem->setColumns([
     'nome' => [
