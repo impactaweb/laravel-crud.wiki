@@ -72,6 +72,12 @@ Ou se não quiser nenhuma ação na listagem, informe FALSE no segundo parâmetr
 ```php
 $listagem = new Listing('id_usuario', false);
 ```
+Também é possível setar ações no controlador. O setActions() reseta as ações com as que você inserir:
+```php 
+# neste exemplo pegamos as ações padrão e adicionamos uma "Teste"
+$listagem->setActions($listagem->getActions() + ['Teste' => ['url' => '#', 'method' => 'post']]);
+```
+
 Estas ações são personalizáveis e muito dependentes do front, a classe em si não faz muito até o momento.
 Digamos que está na versão beta e aceitando sugestões.
 
