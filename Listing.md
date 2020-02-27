@@ -98,5 +98,14 @@ Este método aceita como parâmetro uma view diferente, caso seja necessário fu
 ### campos de data em callback
 Se por exemplo você tentar formatar um campo de data(ex: created_at) e este estiver declarado como `protected $dates` na Model, irá dar problema. Neste caso é melhor utilizar um acessor() ao invés de formatar direto na listagem, até recomendado.
 
+# UPDATES =========
+```php
+/**
+* por padrão se a listagem receber uma requisição em ajax ela retorna json. 
+* Informando FALSE neste método abaixo essa verificação é ignorada e retorna o template como de costume.
+*/
+$listagem->setCheckAjaxRequest(bool)
+```
+
 
 
