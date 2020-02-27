@@ -106,6 +106,21 @@ Se por exemplo você tentar formatar um campo de data(ex: created_at) e este est
 */
 $listagem->setCheckAjaxRequest(bool)
 ```
+### checkbox e idCheckbox:
+
+- Para remover a coluna do checkbox:
+```php
+$listagem->setCheckBox(false);
+```
+
+- Para alterar o campo que vai no value do checkbox:
+```php
+$listagem->setCheckBoxId('outro_campo_da_tabela');
+# dica: pode-se omitir por exemplo a coluna ID, deixando vazio o parâmetro ao instanciar a listagem:
+$listagem = new Listing();
+# mas mesmo assim informar ao checkbox que vc deseja o campo id_ no checkbox:
+$listagem->setCheckBoxId('user_id');
+```
 
 
 
