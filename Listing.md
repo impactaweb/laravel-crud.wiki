@@ -108,15 +108,29 @@ $listagem->setCheckAjaxRequest(bool)
 ```
 ### checkbox e idCheckbox:
 
-- Para remover a coluna do checkbox:
+- Para remover a coluna do checkbox informe FALSE no segundo parâmetro do setColumns:
 ```php
-$listagem->setCheckBox(false);
+        $listagem->setColumns([
+            'cargo' => [
+                'label' => 'Vaga'
+            ], 
+            'valor_inscricao' =>
+            [
+                'label' => 'Valor',
+                'callback' => function($valor) {
+                    return 'R$ ' . number_format($valor, 2, ',', '.');
+                }
+            ]
+        ], false);
 ```
 
 - Para alterar o campo que vai no value do checkbox:
 ```php
 $listagem->setCheckBoxId('outro_campo_da_tabela');
-# dica: pode-se omitir por exemplo a coluna ID, deixando vazio o parâmetro ao instanciar a listagem:
+/**
+* dica: pode-se omitir por exemplo a coluna ID, deixando vazio o
+* parâmetro ao instanciar a listagem:
+*/ 
 $listagem = new Listing();
 # mas mesmo assim informar ao checkbox que vc deseja o campo id_ no checkbox:
 $listagem->setCheckBoxId('user_id');
