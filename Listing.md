@@ -102,7 +102,8 @@ Se por exemplo você tentar formatar um campo de data(ex: created_at) e este est
 ```php
 /**
 * por padrão se a listagem receber uma requisição em ajax ela retorna json. 
-* Informando FALSE neste método abaixo essa verificação é ignorada e retorna o template como de costume.
+* Informando FALSE neste método abaixo essa verificação é ignorada e 
+* retorna o template como de costume.
 */
 $listagem->setCheckAjaxRequest(bool)
 ```
