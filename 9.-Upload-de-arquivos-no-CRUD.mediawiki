@@ -1,0 +1,26 @@
+Para fazer upload de arquivos basta dar um use na trait Upload e CrudControllerTrait.
+
+```php
+use Impactaweb\Crud\Traits\Upload;
+
+class CrudTable1Controller extends Controller
+{
+    use CrudControllerTrait;
+    use Upload;
+}
+```
+
+Para salvar o arquivo e popular o campo da model, basta colocar a seguinte função dentro do seu controlador:
+Código de exemplo:
+
+```php
+protected function afterSave($modelObj)
+    {
+        if (request()->hasFile('file')) {
+            $modelObj->file = $this->saveFileFromRequest('file', 'uploads/227/CrudDemo/');
+            $modelObj->save();
+        }
+
+        Session::flash('success', 'CrudTeste salvo com sucesso!');
+    }
+```
